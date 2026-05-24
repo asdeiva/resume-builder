@@ -1,0 +1,57 @@
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body {
+    background: white !important;
+  }
+
+  .app-header,
+  .editor-panel {
+    display: none !important;
+  }
+
+  .app {
+    height: auto;
+    overflow: visible;
+  }
+
+  .main {
+    display: block;
+    overflow: visible;
+  }
+
+  .preview-panel {
+    padding: 0;
+    background: white;
+    overflow: visible;
+  }
+
+  .preview-wrapper {
+    box-shadow: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: auto !important;
+  }
+
+  .resume {
+    padding: 0;
+  }
+
+  .resume-entry,
+  .resume-project,
+  .resume-custom-block {
+    page-break-inside: avoid;
+  }
+
+  .resume__contact a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  a[href]::after {
+    content: none;
+  }
+}

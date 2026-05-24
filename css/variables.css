@@ -1,0 +1,64 @@
+:root {
+  /* Vibrant palette */
+  --color-violet: #7c3aed;
+  --color-indigo: #4f46e5;
+  --color-cyan: #06b6d4;
+  --color-teal: #14b8a6;
+  --color-emerald: #10b981;
+  --color-amber: #f59e0b;
+  --color-orange: #f97316;
+  --color-rose: #f43f5e;
+  --color-pink: #ec4899;
+  --color-fuchsia: #d946ef;
+
+  --gradient-app: linear-gradient(135deg, #ede9fe 0%, #cffafe 35%, #fce7f3 70%, #fef3c7 100%);
+  --gradient-toolbar: linear-gradient(90deg, #4f46e5 0%, #7c3aed 40%, #ec4899 100%);
+  --gradient-primary: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+  --gradient-save: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
+  --gradient-pdf: linear-gradient(135deg, #f97316 0%, #f43f5e 100%);
+  --gradient-preview: linear-gradient(160deg, #ddd6fe 0%, #a5f3fc 50%, #fbcfe8 100%);
+
+  /* UI surfaces */
+  --color-bg: #f5f3ff;
+  --color-surface: #ffffff;
+  --color-surface-tint: rgba(255, 255, 255, 0.85);
+  --color-border: rgba(99, 102, 241, 0.2);
+  --color-text: #1e1b4b;
+  --color-text-muted: #5b5675;
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-danger: #e11d48;
+  --color-danger-hover: #be123c;
+  --color-accent: #8b5cf6;
+
+  /* Resume preview (keep professional) */
+  --resume-text: #1a1a2e;
+  --resume-muted: #4a5568;
+  --resume-border: #cbd5e0;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-resume: "Georgia", "Times New Roman", Times, serif;
+  --font-resume-modern: var(--font-sans);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  /* Layout */
+  --toolbar-height: auto;
+  --editor-width: 40%;
+  --radius: 10px;
+  --radius-sm: 8px;
+  --shadow: 0 2px 8px rgba(79, 70, 229, 0.08);
+  --shadow-lg: 0 8px 32px rgba(79, 70, 229, 0.15);
+  --shadow-card: 0 4px 14px rgba(124, 58, 237, 0.1);
+
+  /* Page sizes */
+  --page-a4-width: 210mm;
+  --page-letter-width: 8.5in;
+}
